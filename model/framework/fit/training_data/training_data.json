@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos9ueu",
+  "slug": "small-world-enamine-real",
+  "task": "Sampling",
+  "subtask": "Similarity search",
+  "status": "unreleased",
+  "caveat": "Nothing is trained. The search runs on the public SmallWorld server and uses the 2022 version of Enamine REAL, although the server also has a newer one from 2025.",
+  "licence_note": "No data is stored. The October record gives Enamine's terms of use (LicenseRef-Enamine-Terms-of-Use, https://enamine.net/terms-of-use).",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "enamine-real-22q1",
+      "status": "unreleased",
+      "dataset_role": "search-library",
+      "dataset": "Enamine REAL Database, SmallWorld map REAL-Database-22Q1",
+      "n_compounds": 4492114676,
+      "label_type": "none",
+      "reason_code": "commercial",
+      "reason": "Commercial catalogue, searched on a remote server; Enamine's terms do not allow copies.",
+      "evidence": "model/framework/code/similarity.py, get_maps(), label REAL-, matches only REAL-Database-22Q1; https://sw.docking.org/search/maps lists it with 4,492,114,676 entries (checked 2026-12-24)",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
